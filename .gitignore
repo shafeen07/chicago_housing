@@ -1,0 +1,30 @@
+# Environment
+.env
+
+# Data (DuckDB is a build artifact, not committed)
+data/warehouse.duckdb
+data/warehouse.duckdb.wal
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+dist/
+build/
+
+# dbt
+dbt_project/target/
+dbt_project/logs/
+dbt_project/.user.yml
+
+# Evidence
+evidence_project/.evidence/
+evidence_project/node_modules/
+evidence_project/.svelte-kit/
+evidence_project/build/
+
+# OS
+.DS_Store
+Thumbs.db
